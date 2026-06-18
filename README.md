@@ -28,4 +28,4 @@ The software operates on a Python-based infrastructure, integrating the followin
 
 ## Contact
 
-For academic inquiries, collaboration opportunities, or project information, please contact meta.museums.turin@gmail.com.
+For academic inquiries, collaboration opportunities, or project information, please contact info.emotions.mood@gmail.com.
