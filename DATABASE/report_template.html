@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; }
+        .container { max-width: 800px; margin: 20px auto; padding: 20px; }
+        .header { text-align: center; margin-bottom: 40px; }
+        .header h1 { color: #0056b3; font-size: 28px; margin-bottom: 5px; }
+        .header p { color: #0056b3; font-weight: bold; }
+        .blue-line { border-top: 3px solid #0056b3; margin: 20px 0; }
+        .section-title { color: #222; font-weight: bold; text-transform: uppercase; font-size: 18px; border-left: 5px solid #0056b3; padding-left: 10px; margin: 30px 0 15px 0; }
+        .assessment-box { background-color: #f8f9fa; padding: 15px; border-radius: 8px; border: 1px solid #eee; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th { color: #222; font-weight: bold; padding: 10px; }
+        td { color: #0056b3; font-weight: bold; padding: 15px; font-size: 16px; border-top: 1px solid #eee; }
+        .reliability-box { background-color: #f0f7ff; padding: 25px; border-radius: 8px; text-align: center; margin: 20px 0; border: 1px solid #d0e3ff; font-size: 16px; }
+        .context-box { background-color: #fffdf5; border: 1px solid #f1e09a; padding: 20px; border-radius: 8px; margin-top: 20px; }
+        .context-box p { margin: 10px 0; font-size: 14px; }
+        .chart-container { text-align: center; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Emotion Evolution Analysis</h1>
+            <p>Prepared for: <a href="mailto:$user_email" style="color:#0056b3;">$user_email</a></p>
+        </div>
+        <div class="blue-line"></div>
+
+        <div class="section-title">Experiment Timeline</div>
+        <p style="font-size: 14px;">Duration: <span style="color:#0056b3; font-weight:bold;">$duration</span> ($start_time - $end_time)</p>
+
+        <div class="section-title">$emotion_nm SELF-ASSESSMENT</div>
+        <div class="assessment-box">
+            <p style="margin:0; font-size:14px;"><strong>Before experiment:</strong> $before_label</p>
+            <p style="margin:10px 0 0 0; font-size:14px;"><strong>After experiment:</strong> $after_label</p>
+        </div>
+
+        <div class="section-title">$emotion_nm STATISTICS</div>
+        <table>
+            <tr><th>Min</th><th>Max</th><th>Mean</th><th>SD</th></tr>
+            <tr>
+                <td>$min_val</td>
+                <td>$max_val</td>
+                <td>$mean_val</td>
+                <td>$sd_val</td>
+            </tr>
+        </table>
+
+        <div class="reliability-box">
+            Reliability of selection (R²) = <strong>$r2_mean</strong>
+        </div>
+
+        <div class="section-title">CONTEXTUAL AWARENESS</div>
+        <div class="context-box">
+            <p><strong>Min Context:</strong> While $emotion_nm was minimal, played: $music_min</p>
+            <p><strong>Max Context:</strong> While $emotion_nm was maximal, played: $music_max</p>
+        </div>
+
+        <div class="chart-container">
+            <img src="cid:emotion_chart" style="max-width: 100%; height: auto;">
+        </div>
+
+        <div style="text-align: center; font-size: 12px; color: #aaa; margin-top: 40px;">
+            &copy; 2026 Department of Construction Management and Real Estate, Vilnius Tech, Lithuania.
+        </div>
+    </div>
+</body>
+</html>

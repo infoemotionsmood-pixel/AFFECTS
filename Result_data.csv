@@ -1,0 +1,7 @@
+start_time,end_time,coeficient,tendency,R2,number_of_coeficients,artist,song,video_description
+2026-04-12T13:18:28Z,2026-04-12T13:18:28Z,Emotional,>,0.9848111411865718,26,The Who,Baba O'Riley,Neuschwanstein Castle (Germany)
+2026-04-12T13:18:58Z,2026-04-12T13:18:58Z,Emotional,>,0.984477345544497,26,Queen,Bohemian Rhapsody,"Statue of Liberty (New York, USA)"
+2026-04-12T13:19:56Z,2026-04-12T13:20:16Z,Emotional,>,0.9866238897462704,24,The Who,Baba O'Riley,"Eiffel Tower (Paris, France)"
+2026-04-12T13:20:18Z,2026-04-12T13:20:28Z,Emotional,>,0.9749145917326325,17,Led Zeppelin,Stairway to Heaven,Great Pyramid of Giza (Egypt)
+2026-04-12T13:20:46Z,2026-04-12T13:20:58Z,Thoughtful,>,0.9390249681395769,9,U2,With or Without You,Stonehenge (England)
+2026-04-12T13:23:52Z,2026-04-12T13:23:58Z,Concentrated,>,0.4484129879320491,3,Pink Floyd,Comfortably Numb,"The Acropolis (Athens, Greece)"
